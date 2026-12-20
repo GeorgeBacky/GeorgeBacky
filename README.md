@@ -27,7 +27,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**StateOfBlock**]([https://STATEOFBLOCK-URL](https://stateofblock.xyz)) | ONE LINE: what it does and for whom | STACK |
+| [**StateOfBlock**]([https://STATEOFBLOCK-URL](https://stateofblock.xyz)) | Tokenized Real Estate  | Next.js · TypeScript · Web3 |
 | [**ZEC Pay Links**] | Privacy-first Zcash payment links | Next.js · TypeScript · Web3 |
 | [**LeakLens**](https://leak-lens.vercel.app/) | One line on the problem it solves | React · Node · MongoDB |
 
